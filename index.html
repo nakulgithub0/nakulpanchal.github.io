@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Portfolio – Scientific Illustrations & Data Analysis</title>
+    <!-- Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Base styles */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f7f9fb;
+        }
+        a {
+            color: #006d77;
+            text-decoration: none;
+        }
+        header {
+            background-color: #0a9396;
+            color: #fff;
+            padding: 1.5rem 2rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            font-weight: 600;
+        }
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .hero {
+            position: relative;
+            /* Use the locally saved hero image inside the portfolio folder */
+            background-image: url('hero.png');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+            padding: 6rem 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            text-align: center;
+        }
+        .section {
+            padding: 3rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .section h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #0a9396;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: space-between;
+        }
+        .service-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            flex: 1 1 calc(45% - 1rem);
+            padding: 1.5rem;
+            transition: transform 0.2s;
+        }
+        .service-card:hover {
+            transform: translateY(-4px);
+        }
+        .service-card h4 {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            color: #006d77;
+        }
+        .service-card p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+        .pricing {
+            background-color: #e9f5f5;
+            border-radius: 8px;
+            padding: 2rem;
+        }
+        .pricing ul {
+            list-style: disc;
+            margin-left: 1.5rem;
+        }
+        .contact {
+            background-color: #0a9396;
+            color: #fff;
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+        }
+        .contact h3 {
+            color: #fff;
+        }
+        .contact p {
+            margin: 0.5rem 0;
+        }
+        footer {
+            background-color: #004e64;
+            color: #fff;
+            text-align: center;
+            padding: 1rem 2rem;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+            }
+            .service-card {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Scientific Illustrations &amp; Data Analysis</h1>
+        <p>Expert research visuals, statistical graphs, and image data analysis</p>
+    </header>
+    <section class="hero">
+        <h2>Bring Your Research to Life</h2>
+        <p>High‑quality scientific illustrations, poster designs, and data visualizations that communicate complex ideas clearly and professionally.</p>
+    </section>
+    <section class="section">
+        <h3>About Me</h3>
+        <p>I am a researcher with extensive experience in creating compelling visual materials for scientific communication. My services range from producing poster and presentation graphics to crafting custom statistical plots and performing image data analysis. Each project is tailored to meet your research goals and publication requirements.</p>
+    </section>
+    <section class="section">
+        <h3>Services</h3>
+        <div class="services">
+            <div class="service-card">
+                <h4>Scientific Posters &amp; Presentations</h4>
+                <p>Design visually engaging conference posters and presentation slides that highlight your findings effectively. Includes layout design, figure preparation, and typographic optimization.</p>
+            </div>
+            <div class="service-card">
+                <h4>Illustrations &amp; Figures</h4>
+                <p>Create detailed scientific illustrations, schematics, and graphical abstracts that accurately represent complex processes and mechanisms.</p>
+            </div>
+            <div class="service-card">
+                <h4>Statistical Graphs</h4>
+                <p>Develop clear and informative charts and plots using R, Python, or graphing software. Services include data cleaning, statistical analysis, and bespoke chart design.</p>
+            </div>
+            <div class="service-card">
+                <h4>Image Data Analysis</h4>
+                <p>Analyze and visualize imaging data (e.g., microscopy, MRI, histology) using advanced quantitative methods. Deliverables include annotated images, plots, and summary reports.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section pricing">
+        <h3>Pricing</h3>
+        <p>Pricing is based on project complexity and time required. Industry‑standard rates for scientific design start at <strong>£60 per hour</strong> (approximately <strong>$75 USD</strong>) with typical single figures ranging between <strong>£120–£320</strong> (equivalent to $150–$400)【943864328904651†L155-L165】. Larger projects such as full posters or presentations may range from £250 to £2,000. Please <a href="#contact">contact me</a> with your project details for an accurate quote.</p>
+        <ul>
+            <li>Hourly rate: from £60 (≈$75)</li>
+            <li>Single figure: £120–£320 (≈$150–$400)</li>
+            <li>Poster or slide deck: £250–£2,000</li>
+            <li>Image data analysis projects: custom quotes</li>
+        </ul>
+        <p>Payments are accepted via credit/debit card or bank transfer. Quotes include a detailed timeline and deliverables.</p>
+    </section>
+    <section class="section" id="contact">
+        <h3>Contact &amp; Enquiries</h3>
+        <p>If you have a project in mind or need more information, feel free to get in touch. Please provide a brief description of your needs, desired timeline, and any draft materials you may have.</p>
+        <div class="contact">
+            <p><strong>Email:</strong> <a href="mailto:research.visuals@example.com" style="color:#fff;">research.visuals@example.com</a></p>
+            <p><strong>Location:</strong> Bonnyrigg, Scotland (available for remote collaborations worldwide)</p>
+            <p><strong>Availability:</strong> New projects typically booked 2–4 weeks in advance; rush services may be available at additional cost.</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 Research Visual Services. All rights reserved.</p>
+    </footer>
+</body>
+</html>

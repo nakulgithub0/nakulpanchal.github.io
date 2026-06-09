@@ -1,0 +1,20 @@
+/* Additional styles can be defined here. This file is intentionally kept minimal 
+   because the main styles are included inline within index.html. Feel free to 
+   customize fonts, colors or layout further by editing this file. */
+
+/* Example: adjust the hero section overlay for better contrast */
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(10,147,150,0.4), rgba(10,147,150,0.7));
+    z-index: 0;
+}
+
+.hero > * {
+    position: relative;
+    z-index: 1;
+}
